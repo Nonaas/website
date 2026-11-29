@@ -1,0 +1,58 @@
+{
+    "meta.title": "Jonas Wahle",
+    "meta.description": "Personal website of Jonas Wahle, software engineer in public transport: work, games and contact.",
+    "meta.ogDescription": "Personal website of Jonas Wahle.",
+
+    "skip": "Skip to content",
+    "nav.label": "Main",
+    "nav.about": "About",
+    "nav.work": "Work",
+    "nav.contact": "Contact",
+
+    "lang.toggleText": "DE",
+    "lang.toggleLabel": "Switch to German",
+    "lang.toggleLang": "de",
+
+    "theme.toLight": "Switch to light theme",
+    "theme.toDark": "Switch to dark theme",
+    "menu.open": "Open navigation",
+    "menu.close": "Close navigation",
+
+    "hero.lead": "Software engineer in public transport. Here you can find what I do, what I build in my free time, and how to reach me.",
+    "hero.about": "About me",
+    "hero.contact": "Get in touch",
+
+    "about.title": "About",
+    "about.text1": "I'm Jonas, a software engineer working on software for public transport.",
+    "about.text2": "Away from work I enjoy music, video games, jogging and the occasional bit of bouldering, and I love cats. When time allows, I also make games of my own.",
+
+    "work.title": "Work",
+    "work.transit.period": "Since 2026",
+    "work.transit.title": "Public transport",
+    "work.transit.text": "Software development for public transport (ÖPNV) at an international company.",
+    "work.edi.period": "2025–2026",
+    "work.edi.title": "B2B data exchange (EDI)",
+    "work.edi.text": "Solutions for electronic data interchange (EDI) between businesses, built with .NET at a startup.",
+    "work.packaging.period": "2022–2025",
+    "work.packaging.title": "Packaging industry",
+    "work.packaging.text": "Industry software for the packaging industry, built with .NET at a software house.",
+    "work.social.period": "2016–2022",
+    "work.social.title": "Social sector",
+    "work.social.text": "Worked in the social sector before moving into software development.",
+    "work.games.period": "Free time",
+    "work.games.title": "Games in my free time",
+    "work.games.text": "Games of my own, published as Gamewhale Studios on itch.io.",
+    "work.games.link": "View on itch.io",
+
+    "contact.title": "Contact",
+    "contact.text": "Have a question or an idea you'd like to talk about? Send me an email.",
+    "contact.mail": "Send an email",
+    "contact.copy": "Copy address",
+    "copy.done": "Address copied.",
+    "copy.failed": "Could not copy. Please select the address manually.",
+
+    "footer.top": "Back to top",
+    "footer.imprint": "Impressum",
+    "footer.privacy": "Privacy policy",
+    "footer.navLabel": "Footer"
+}
