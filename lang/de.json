@@ -1,0 +1,58 @@
+{
+    "meta.title": "Jonas Wahle",
+    "meta.description": "Persönliche Website von Jonas Wahle, Softwareentwickler im ÖPNV: Arbeit, Spiele und Kontakt.",
+    "meta.ogDescription": "Persönliche Website von Jonas Wahle.",
+
+    "skip": "Zum Inhalt springen",
+    "nav.label": "Hauptnavigation",
+    "nav.about": "Über mich",
+    "nav.work": "Arbeit",
+    "nav.contact": "Kontakt",
+
+    "lang.toggleText": "EN",
+    "lang.toggleLabel": "Auf Englisch wechseln",
+    "lang.toggleLang": "en",
+
+    "theme.toLight": "Zum hellen Design wechseln",
+    "theme.toDark": "Zum dunklen Design wechseln",
+    "menu.open": "Navigation öffnen",
+    "menu.close": "Navigation schließen",
+
+    "hero.lead": "Softwareentwickler im ÖPNV. Hier findest du, was ich beruflich mache, was ich in meiner Freizeit baue und wie du mich erreichst.",
+    "hero.about": "Über mich",
+    "hero.contact": "Kontakt aufnehmen",
+
+    "about.title": "Über mich",
+    "about.text1": "Ich bin Jonas, Softwareentwickler, und arbeite an Software für den öffentlichen Nahverkehr.",
+    "about.text2": "Abseits der Arbeit mag ich Musik, Videospiele, Joggen und gelegentlich Bouldern, und ich liebe Katzen. Wenn die Zeit es zulässt, entwickle ich auch eigene Spiele.",
+
+    "work.title": "Arbeit",
+    "work.transit.period": "Seit 2026",
+    "work.transit.title": "Öffentlicher Nahverkehr",
+    "work.transit.text": "Softwareentwicklung für den ÖPNV in einem internationalen Unternehmen.",
+    "work.edi.period": "2025–2026",
+    "work.edi.title": "B2B-Datenaustausch (EDI)",
+    "work.edi.text": "Lösungen für den elektronischen Datenaustausch (EDI) zwischen Unternehmen, entwickelt mit .NET in einem Startup.",
+    "work.packaging.period": "2022–2025",
+    "work.packaging.title": "Verpackungsindustrie",
+    "work.packaging.text": "Branchensoftware für die Verpackungsindustrie, entwickelt mit .NET in einem Softwarehaus.",
+    "work.social.period": "2016–2022",
+    "work.social.title": "Sozialer Bereich",
+    "work.social.text": "Tätigkeit im sozialen Bereich, bevor ich in die Softwareentwicklung gewechselt bin.",
+    "work.games.period": "Freizeit",
+    "work.games.title": "Spiele in meiner Freizeit",
+    "work.games.text": "Eigene Spiele, veröffentlicht als Gamewhale Studios auf itch.io.",
+    "work.games.link": "Auf itch.io ansehen",
+
+    "contact.title": "Kontakt",
+    "contact.text": "Du hast eine Frage oder eine Idee, über die du sprechen möchtest? Schreib mir eine E-Mail.",
+    "contact.mail": "E-Mail schreiben",
+    "contact.copy": "Adresse kopieren",
+    "copy.done": "Adresse kopiert.",
+    "copy.failed": "Kopieren nicht möglich. Bitte markiere die Adresse manuell.",
+
+    "footer.top": "Nach oben",
+    "footer.imprint": "Impressum",
+    "footer.privacy": "Datenschutz",
+    "footer.navLabel": "Fußbereich"
+}
